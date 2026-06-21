@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhiteDent — Стоматологическая клиника в Екатеринбурге</title>
+    <meta name="description" content="WhiteDent — современная стоматология премиум-класса. Лечение, имплантация, протезирование. Опытные врачи, новейшее оборудование, гарантия качества.">
+    <meta name="keywords" content="стоматология, лечение зубов, имплантация, протезирование, Екатеринбург">
+    
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦷</text></svg>">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============================
+         ШАПКА
+    ============================= -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">
+                <span class="logo__icon">🦷</span>
+                <span class="logo__text">White<span class="accent">Dent</span></span>
+            </a>
+            
+            <nav class="nav" id="nav">
+                <a href="#features" class="nav__link">О клинике</a>
+                <a href="#services" class="nav__link">Услуги</a>
+                <a href="#doctors" class="nav__link">Врачи</a>
+                <a href="#promotions" class="nav__link">Акции</a>
+                <a href="#technology" class="nav__link">Технологии</a>
+                <a href="#contacts" class="nav__link">Контакты</a>
+            </nav>
+            
+            <a href="#contacts" class="btn btn--header">
+                <i class="fas fa-phone"></i>
+                Записаться
+            </a>
+            
+            <button class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ============================
+         HERO
+    ============================= -->
+    <section class="hero">
+        <div class="container hero__container">
+            <div class="hero__content">
+                <span class="hero__badge">
+                    <i class="fas fa-medal"></i>
+                    Клиника №1 в Екатеринбурге
+                </span>
+                <h1 class="hero__title">Здоровая <span class="accent">улыбка</span><br>за 1 визит</h1>
+                <p class="hero__subtitle">Современная стоматология с применением новейших технологий. Безболезненное лечение, опытные врачи и гарантия результата.</p>
+                <div class="hero__buttons">
+                    <a href="#contacts" class="btn btn--primary">Записаться на приём</a>
+                    <a href="#services" class="btn btn--outline">Наши услуги</a>
+                </div>
+                
+                <div class="hero__features">
+                    <div class="hero-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Гарантия 5 лет</span>
+                    </div>
+                    <div class="hero-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Без боли</span>
+                    </div>
+                    <div class="hero-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Рассрочка 0%</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero__image">
+                <img src="https://images.pexels.com/photos/3845810/pexels-photo-3845810.jpeg?w=800" alt="Стоматолог">
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         ПРЕИМУЩЕСТВА
+    ============================= -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="features__grid">
+                <div class="feature">
+                    <div class="feature__number">15</div>
+                    <h3 class="feature__title">Лет опыта</h3>
+                    <p class="feature__text">Работаем с 2010 года и помогли более 50 000 пациентов</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature__number">25+</div>
+                    <h3 class="feature__title">Врачей</h3>
+                    <p class="feature__text">Специалисты с международным образованием и сертификатами</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature__number">100%</div>
+                    <h3 class="feature__title">Безопасно</h3>
+                    <p class="feature__text">Стерильность, одноразовые инструменты, лицензированные материалы</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature__number">5★</div>
+                    <h3 class="feature__title">Рейтинг</h3>
+                    <p class="feature__text">Высшая оценка на ПроДокторов, Яндекс.Картах и 2GIS</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         УСЛУГИ
+    ============================= -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">Наши услуги</span>
+                <h2 class="section__title">Полный спектр <span class="accent">стоматологии</span></h2>
+                <p class="section__desc">Решаем любые задачи — от ежедневной гигиены до сложной имплантации</p>
+            </div>
+            
+            <div class="services__grid">
+                <div class="service-card">
+                    <div class="service-card__icon"><i class="fas fa-tooth"></i></div>
+                    <h3 class="service-card__title">Терапия</h3>
+                    <p class="service-card__desc">Лечение кариеса, пульпита и других заболеваний зубов</p>
+                    <div class="service-card__footer">
+                        <span class="service-card__price">от 2 500 ₽</span>
+                        <span class="service-card__guarantee">Гарантия 3 года</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-card__icon"><i class="fas fa-teeth"></i></div>
+                    <h3 class="service-card__title">Гигиена</h3>
+                    <p class="service-card__desc">Профессиональная чистка зубов и удаление налёта</p>
+                    <div class="service-card__footer">
+                        <span class="service-card__price">от 3 500 ₽</span>
+                        <span class="service-card__guarantee">Безопасно</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-card__icon"><i class="fas fa-teeth-open"></i></div>
+                    <h3 class="service-card__title">Имплантация</h3>
+                    <p class="service-card__desc">Восстановление зубов имплантами премиум-класса</p>
+                    <div class="service-card__footer">
+                        <span class="service-card__price">от 35 000 ₽</span>
+                        <span class="service-card__guarantee">Гарантия 5 лет</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-card__icon"><i class="fas fa-crown"></i></div>
+                    <h3 class="service-card__title">Протезирование</h3>
+                    <p class="service-card__desc">Коронки, мосты, виниры — натуральная улыбка</p>
+                    <div class="service-card__footer">
+                        <span class="service-card__price">от 18 000 ₽</span>
+                        <span class="service-card__guarantee">Гарантия 5 лет</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-card__icon"><i class="fas fa-smile"></i></div>
+                    <h3 class="service-card__title">Отбеливание</h3>
+                    <p class="service-card__desc">Профессиональное отбеливание Zoom 4 за 1 визит</p>
+                    <div class="service-card__footer">
+                        <span class="service-card__price">от 15 000 ₽</span>
+                        <span class="service-card__guarantee">До 8 тонов</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-card__icon"><i class="fas fa-user-md"></i></div>
+                    <h3 class="service-card__title">Хирургия</h3>
+                    <p class="service-card__desc">Удаление зубов мудрости и сложные операции</p>
+                    <div class="service-card__footer">
+                        <span class="service-card__price">от 3 000 ₽</span>
+                        <span class="service-card__guarantee">Под наркозом</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-card__icon"><i class="fas fa-grin-alt"></i></div>
+                    <h3 class="service-card__title">Ортодонтия</h3>
+                    <p class="service-card__desc">Брекеты, элайнеры — выравнивание прикуса</p>
+                    <div class="service-card__footer">
+                        <span class="service-card__price">от 80 000 ₽</span>
+                        <span class="service-card__guarantee">Рассрочка</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-card__icon"><i class="fas fa-child"></i></div>
+                    <h3 class="service-card__title">Детская</h3>
+                    <p class="service-card__desc">Стоматология для детей в игровой форме</p>
+                    <div class="service-card__footer">
+                        <span class="service-card__price">от 1 500 ₽</span>
+                        <span class="service-card__guarantee">Без слёз</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         ВРАЧИ
+    ============================= -->
+    <section class="doctors" id="doctors">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">Наша команда</span>
+                <h2 class="section__title">Опытные <span class="accent">врачи</span></h2>
+                <p class="section__desc">Каждый наш специалист — эксперт с многолетней практикой</p>
+            </div>
+            
+            <div class="doctors__grid">
+                <div class="doctor">
+                    <div class="doctor__image">
+                        <img src="https://images.pexels.com/photos/5215024/pexels-photo-5215024.jpeg?w=600" alt="Доктор Анна Соколова">
+                    </div>
+                    <div class="doctor__info">
+                        <h3 class="doctor__name">Анна Соколова</h3>
+                        <span class="doctor__role">Главный врач · Терапевт</span>
+                        <ul class="doctor__details">
+                            <li><i class="fas fa-graduation-cap"></i> УГМУ, ординатура</li>
+                            <li><i class="fas fa-briefcase"></i> 18 лет опыта</li>
+                            <li><i class="fas fa-award"></i> Высшая категория</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="doctor">
+                    <div class="doctor__image">
+                        <img src="https://images.pexels.com/photos/5407206/pexels-photo-5407206.jpeg?w=600" alt="Доктор Михаил Петров">
+                    </div>
+                    <div class="doctor__info">
+                        <h3 class="doctor__name">Михаил Петров</h3>
+                        <span class="doctor__role">Хирург · Имплантолог</span>
+                        <ul class="doctor__details">
+                            <li><i class="fas fa-graduation-cap"></i> МГМСУ, ординатура</li>
+                            <li><i class="fas fa-briefcase"></i> 15 лет опыта</li>
+                            <li><i class="fas fa-award"></i> Сертификат Nobel</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="doctor">
+                    <div class="doctor__image">
+                        <img src="https://images.pexels.com/photos/3279196/pexels-photo-3279196.jpeg?w=600" alt="Доктор Елена Морозова">
+                    </div>
+                    <div class="doctor__info">
+                        <h3 class="doctor__name">Елена Морозова</h3>
+                        <span class="doctor__role">Ортодонт · Эстетика</span>
+                        <ul class="doctor__details">
+                            <li><i class="fas fa-graduation-cap"></i> СПбГМУ им. Павлова</li>
+                            <li><i class="fas fa-briefcase"></i> 12 лет опыта</li>
+                            <li><i class="fas fa-award"></i> Сертификат Invisalign</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="doctor">
+                    <div class="doctor__image">
+                        <img src="https://images.pexels.com/photos/5327921/pexels-photo-5327921.jpeg?w=600" alt="Доктор Игорь Волков">
+                    </div>
+                    <div class="doctor__info">
+                        <h3 class="doctor__name">Игорь Волков</h3>
+                        <span class="doctor__role">Детский стоматолог</span>
+                        <ul class="doctor__details">
+                            <li><i class="fas fa-graduation-cap"></i> УГМУ, педиатрия</li>
+                            <li><i class="fas fa-briefcase"></i> 10 лет опыта</li>
+                            <li><i class="fas fa-award"></i> Психолог-педагог</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         АКЦИИ
+    ============================= -->
+    <section class="promotions" id="promotions">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">Спецпредложения</span>
+                <h2 class="section__title">Акции <span class="accent">месяца</span></h2>
+                <p class="section__desc">Воспользуйтесь выгодными условиями прямо сейчас</p>
+            </div>
+            
+            <div class="promotions__grid">
+                <div class="promo promo--blue">
+                    <div class="promo__discount">-50%</div>
+                    <h3 class="promo__title">Бесплатный осмотр и консультация</h3>
+                    <p class="promo__desc">Запишитесь на первичный приём — осмотр и план лечения бесплатно для новых пациентов</p>
+                    <a href="#contacts" class="promo__btn">Записаться</a>
+                </div>
+                
+                <div class="promo promo--green">
+                    <div class="promo__discount">0%</div>
+                    <h3 class="promo__title">Рассрочка на 12 месяцев</h3>
+                    <p class="promo__desc">Любое лечение в рассрочку без процентов и переплат от партнёрских банков</p>
+                    <a href="#contacts" class="promo__btn">Узнать условия</a>
+                </div>
+                
+                <div class="promo promo--orange">
+                    <div class="promo__discount">-30%</div>
+                    <h3 class="promo__title">Скидка на отбеливание</h3>
+                    <p class="promo__desc">Профессиональное отбеливание Zoom 4 со скидкой 30% при записи в этом месяце</p>
+                    <a href="#contacts" class="promo__btn">Воспользоваться</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         ТЕХНОЛОГИИ
+    ============================= -->
+    <section class="technology" id="technology">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">Оборудование</span>
+                <h2 class="section__title">Современные <span class="accent">технологии</span></h2>
+                <p class="section__desc">Используем оборудование ведущих мировых производителей</p>
+            </div>
+            
+            <div class="technology__grid">
+                <div class="tech-card">
+                    <div class="tech-card__image">
+                        <img src="https://images.pexels.com/photos/3845625/pexels-photo-3845625.jpeg?w=600" alt="3D томограф">
+                    </div>
+                    <div class="tech-card__content">
+                        <h3 class="tech-card__title">3D томография</h3>
+                        <p class="tech-card__desc">Точная диагностика с минимальной лучевой нагрузкой</p>
+                    </div>
+                </div>
+                
+                <div class="tech-card">
+                    <div class="tech-card__image">
+                        <img src="https://images.pexels.com/photos/3779757/pexels-photo-3779757.jpeg?w=600" alt="Лазерная стоматология">
+                    </div>
+                    <div class="tech-card__content">
+                        <h3 class="tech-card__title">Лазерное лечение</h3>
+                        <p class="tech-card__desc">Безболезненно, быстро и без кровотечений</p>
+                    </div>
+                </div>
+                
+                <div class="tech-card">
+                    <div class="tech-card__image">
+                        <img src="https://images.pexels.com/photos/3845126/pexels-photo-3845126.jpeg?w=600" alt="Цифровой сканер">
+                    </div>
+                    <div class="tech-card__content">
+                        <h3 class="tech-card__title">Цифровой слепок</h3>
+                        <p class="tech-card__desc">3D-сканирование зубов вместо обычных слепков</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         ОТЗЫВЫ
+    ============================= -->
+        <!-- ============================
+         РЕЗУЛЬТАТЫ ДО/ПОСЛЕ
+    ============================= -->
+    <section class="results" id="results">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">Реальные результаты</span>
+                <h2 class="section__title">Улыбки наших <span class="accent">пациентов</span></h2>
+                <p class="section__desc">Посмотрите как меняется жизнь людей после нашего лечения</p>
+            </div>
+            
+            <div class="results__slider">
+                <button class="slider__btn slider__btn--prev" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="slider__content" id="sliderContent">
+                    <!-- Слайд 1 -->
+                    <div class="slide active">
+                        <div class="slide__images">
+                            <div class="slide__image">
+                                <img src="https://images.pexels.com/photos/3779705/pexels-photo-3779705.jpeg?w=600" alt="До лечения">
+                                <span class="slide__label slide__label--before">До</span>
+                            </div>
+                            <div class="slide__divider">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                            <div class="slide__image">
+                                <img src="https://images.pexels.com/photos/3762453/pexels-photo-3762453.jpeg?w=600" alt="После лечения">
+                                <span class="slide__label slide__label--after">После</span>
+                            </div>
+                        </div>
+                        <div class="slide__info">
+                            <div class="slide__case">
+                                <span class="slide__service">Имплантация + Виниры</span>
+                                <h3 class="slide__title">Полное преображение улыбки</h3>
+                                <p class="slide__quote">"Я долгие годы стеснялась улыбаться. После лечения в WhiteDent я обрела не только новую улыбку, но и уверенность в себе. Спасибо!"</p>
+                                <div class="slide__author">
+                                    <div class="slide__avatar">ОВ</div>
+                                    <div>
+                                        <h4>Ольга Васнецова</h4>
+                                        <span>Лечение: 3 месяца</span>
+                                    </div>
+                                </div>
+                                <div class="slide__rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Слайд 2 -->
+                    <div class="slide">
+                        <div class="slide__images">
+                            <div class="slide__image">
+                                <img src="https://images.pexels.com/photos/3779710/pexels-photo-3779710.jpeg?w=600" alt="До лечения">
+                                <span class="slide__label slide__label--before">До</span>
+                            </div>
+                            <div class="slide__divider">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                            <div class="slide__image">
+                                <img src="https://images.pexels.com/photos/3779706/pexels-photo-3779706.jpeg?w=600" alt="После лечения">
+                                <span class="slide__label slide__label--after">После</span>
+                            </div>
+                        </div>
+                        <div class="slide__info">
+                            <div class="slide__case">
+                                <span class="slide__service">Отбеливание Zoom 4</span>
+                                <h3 class="slide__title">Белоснежная улыбка за 1 визит</h3>
+                                <p class="slide__quote">"Сделал отбеливание перед свадьбой — результат превзошёл все ожидания! Зубы стали на 8 тонов светлее всего за час."</p>
+                                <div class="slide__author">
+                                    <div class="slide__avatar">АП</div>
+                                    <div>
+                                        <h4>Александр Петров</h4>
+                                        <span>Лечение: 1 визит</span>
+                                    </div>
+                                </div>
+                                <div class="slide__rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Слайд 3 -->
+                    <div class="slide">
+                        <div class="slide__images">
+                            <div class="slide__image">
+                                <img src="https://images.pexels.com/photos/3779709/pexels-photo-3779709.jpeg?w=600" alt="До лечения">
+                                <span class="slide__label slide__label--before">До</span>
+                            </div>
+                            <div class="slide__divider">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                            <div class="slide__image">
+                                <img src="https://images.pexels.com/photos/3845981/pexels-photo-3845981.jpeg?w=600" alt="После лечения">
+                                <span class="slide__label slide__label--after">После</span>
+                            </div>
+                        </div>
+                        <div class="slide__info">
+                            <div class="slide__case">
+                                <span class="slide__service">Ортодонтия · Брекеты</span>
+                                <h3 class="slide__title">Идеальный прикус за 18 месяцев</h3>
+                                <p class="slide__quote">"Елена Викторовна — настоящий профессионал! Носила брекеты полтора года, теперь у меня ровные зубы и красивая улыбка. Очень довольна результатом!"</p>
+                                <div class="slide__author">
+                                    <div class="slide__avatar">МК</div>
+                                    <div>
+                                        <h4>Мария Климова</h4>
+                                        <span>Лечение: 18 месяцев</span>
+                                    </div>
+                                </div>
+                                <div class="slide__rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="slider__btn slider__btn--next" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                
+                <div class="slider__dots" id="sliderDots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+            </div>
+            
+            <!-- Бейджи рейтингов внизу -->
+            <div class="results__badges">
+                <div class="badge-card">
+                    <div class="badge-card__score">4.9</div>
+                    <div class="badge-card__stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <div class="badge-card__label">ПроДокторов</div>
+                    <div class="badge-card__count">328 отзывов</div>
+                </div>
+                <div class="badge-card">
+                    <div class="badge-card__score">5.0</div>
+                    <div class="badge-card__stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <div class="badge-card__label">Yandex Maps</div>
+                    <div class="badge-card__count">156 отзывов</div>
+                </div>
+                <div class="badge-card">
+                    <div class="badge-card__score">4.8</div>
+                    <div class="badge-card__stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <div class="badge-card__label">2GIS</div>
+                    <div class="badge-card__count">204 отзыва</div>
+                </div>
+                <div class="badge-card">
+                    <div class="badge-card__score">4.9</div>
+                    <div class="badge-card__stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <div class="badge-card__label">Google</div>
+                    <div class="badge-card__count">89 отзывов</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         FAQ + ЧАТ-БЛОК
+    ============================= -->
+    <section class="faq-chat" id="faq">
+        <div class="container faq-chat__container">
+            <!-- FAQ слева -->
+            <div class="faq">
+                <span class="section__label">Частые вопросы</span>
+                <h2 class="section__title">Отвечаем на ваши <span class="accent">вопросы</span></h2>
+                <p class="section__desc-left">Если не нашли ответ — задайте его в чате справа</p>
+                
+                <div class="faq__list">
+                    <div class="faq-item active">
+                        <button class="faq-item__question">
+                            <span>Больно ли лечить зубы в WhiteDent?</span>
+                            <span class="faq-item__icon"></span>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Нет, мы используем современные методы анестезии и компьютерное обезболивание Wand. Большинство наших пациентов отмечают, что лечение проходит абсолютно безболезненно. Перед инъекцией мы делаем аппликационную анестезию, поэтому даже укол вы не почувствуете.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Сколько времени занимает имплантация?</span>
+                            <span class="faq-item__icon"></span>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Сама операция установки импланта занимает 30-60 минут под местной анестезией. Полный процесс приживления — от 3 до 6 месяцев, после чего устанавливается коронка. У нас также есть технология одномоментной имплантации с установкой временной коронки в день операции.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Какая гарантия на ваши работы?</span>
+                            <span class="faq-item__icon"></span>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>На терапевтическое лечение — 3 года. На протезирование и имплантацию — 5 лет. На импланты премиум-класса (Nobel, Straumann) — пожизненная гарантия производителя. Все условия гарантии прописываются в договоре.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Есть ли рассрочка на лечение?</span>
+                            <span class="faq-item__icon"></span>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Да, мы предлагаем беспроцентную рассрочку на 12 месяцев от наших банков-партнёров (Тинькофф, Сбербанк, Альфа-Банк). Оформление занимает 5 минут прямо в клинике. Также действует система скидок и накопительная программа лояльности.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Можно ли прийти без предварительной записи?</span>
+                            <span class="faq-item__icon"></span>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Мы рекомендуем записываться заранее, чтобы вам не пришлось ждать. Однако при острой зубной боли мы принимаем без записи — обратитесь к администратору, и мы найдём для вас врача в течение 30 минут.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Делаете ли вы детям наркоз?</span>
+                            <span class="faq-item__icon"></span>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Да, мы проводим лечение детей под седацией (закисью азота) и медикаментозным сном с участием анестезиолога-реаниматолога. Это безопасные методы, которые позволяют качественно вылечить зубы ребёнку без стресса.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Чат-блок справа -->
+            <div class="chat">
+                <div class="chat__header">
+                    <div class="chat__avatar">
+                        <img src="https://images.pexels.com/photos/5215024/pexels-photo-5215024.jpeg?w=200" alt="Консультант">
+                        <span class="chat__status"></span>
+                    </div>
+                    <div class="chat__info">
+                        <h3>Анна Соколова</h3>
+                        <span>Главный врач · <span class="online">онлайн</span></span>
+                    </div>
+                </div>
+                
+                <div class="chat__body" id="chatBody">
+                    <div class="message message--bot">
+                        <p>👋 Здравствуйте! Меня зовут Анна, я главный врач клиники WhiteDent.</p>
+                    </div>
+                    <div class="message message--bot">
+                        <p>Готова ответить на любые вопросы по лечению, ценам и записи.</p>
+                    </div>
+                    <div class="message message--bot">
+                        <p>Что вас интересует? 😊</p>
+                    </div>
+                </div>
+                
+                <div class="chat__quick">
+                    <button class="quick-btn" data-msg="Хочу узнать цены">💰 Цены</button>
+                    <button class="quick-btn" data-msg="Когда можно записаться?">📅 Записаться</button>
+                    <button class="quick-btn" data-msg="Расскажите про имплантацию">🦷 Имплантация</button>
+                </div>
+                
+                <div class="chat__input">
+                    <input type="text" placeholder="Напишите сообщение..." id="chatInput">
+                    <button class="chat__send" id="chatSend">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         ЗАПИСЬ НА ПРИЁМ
+    ============================= -->
+    <section class="booking" id="contacts">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">Онлайн-запись</span>
+                <h2 class="section__title">Запишитесь за <span class="accent">3 шага</span></h2>
+                <p class="section__desc">Заполните форму — администратор перезвонит для подтверждения</p>
+            </div>
+            
+            <div class="booking__container">
+                <!-- Прогресс-бар -->
+                <div class="booking__progress">
+                    <div class="step active" data-step="1">
+                        <div class="step__circle">1</div>
+                        <span class="step__label">Услуга и врач</span>
+                    </div>
+                    <div class="step__line"></div>
+                    <div class="step" data-step="2">
+                        <div class="step__circle">2</div>
+                        <span class="step__label">Дата и время</span>
+                    </div>
+                    <div class="step__line"></div>
+                    <div class="step" data-step="3">
+                        <div class="step__circle">3</div>
+                        <span class="step__label">Контакты</span>
+                    </div>
+                </div>
+                
+                <!-- Форма -->
+                <form class="booking__form" id="bookingForm">
+                    <!-- Шаг 1 -->
+                    <div class="booking__step active" data-step="1">
+                        <h3 class="booking__title">Выберите услугу и врача</h3>
+                        <div class="booking__grid">
+                            <div class="form-group">
+                                <label>Услуга</label>
+                                <select class="form__input" required>
+                                    <option value="">Выберите услугу</option>
+                                    <option>Терапия (лечение кариеса)</option>
+                                    <option>Гигиена и чистка</option>
+                                    <option>Имплантация</option>
+                                    <option>Протезирование</option>
+                                    <option>Отбеливание Zoom 4</option>
+                                    <option>Хирургия</option>
+                                    <option>Ортодонтия (брекеты)</option>
+                                    <option>Детская стоматология</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Врач</label>
+                                <select class="form__input" required>
+                                    <option value="">Любой свободный</option>
+                                    <option>Анна Соколова (Терапевт)</option>
+                                    <option>Михаил Петров (Имплантолог)</option>
+                                    <option>Елена Морозова (Ортодонт)</option>
+                                    <option>Игорь Волков (Детский)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="button" class="btn btn--primary booking__next" data-next="2">
+                            Далее <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    
+                    <!-- Шаг 2 -->
+                    <div class="booking__step" data-step="2">
+                        <h3 class="booking__title">Когда вам удобно?</h3>
+                        <div class="booking__grid">
+                            <div class="form-group">
+                                <label>Дата</label>
+                                <input type="date" class="form__input" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Время</label>
+                                <select class="form__input" required>
+                                    <option value="">Выберите время</option>
+                                    <option>09:00</option>
+                                    <option>10:00</option>
+                                    <option>11:00</option>
+                                    <option>12:00</option>
+                                    <option>13:00</option>
+                                    <option>14:00</option>
+                                    <option>15:00</option>
+                                    <option>16:00</option>
+                                    <option>17:00</option>
+                                    <option>18:00</option>
+                                    <option>19:00</option>
+                                    <option>20:00</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="booking__buttons">
+                            <button type="button" class="btn btn--outline booking__prev" data-prev="1">
+                                <i class="fas fa-arrow-left"></i> Назад
+                            </button>
+                            <button type="button" class="btn btn--primary booking__next" data-next="3">
+                                Далее <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Шаг 3 -->
+                    <div class="booking__step" data-step="3">
+                        <h3 class="booking__title">Ваши контакты</h3>
+                        <div class="booking__grid">
+                            <div class="form-group">
+                                <label>Ваше имя</label>
+                                <input type="text" class="form__input" placeholder="Иван Иванов" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Телефон</label>
+                                <input type="tel" class="form__input" placeholder="+7 (___) ___-__-__" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Комментарий (необязательно)</label>
+                            <textarea class="form__input form__textarea" placeholder="Опишите вашу проблему или пожелания..."></textarea>
+                        </div>
+                        <div class="booking__buttons">
+                            <button type="button" class="btn btn--outline booking__prev" data-prev="2">
+                                <i class="fas fa-arrow-left"></i> Назад
+                            </button>
+                            <button type="submit" class="btn btn--primary">
+                                <i class="fas fa-check"></i> Записаться
+                            </button>
+                        </div>
+                        <p class="form__note">
+                            <i class="fas fa-shield-alt"></i>
+                            Ваши данные защищены и не передаются третьим лицам
+                        </p>
+                    </div>
+                </form>
+            </div>
+            
+            <!-- Контакты + адрес -->
+            <div class="booking__contacts">
+                <div class="contact-info">
+                    <div class="contact-info__item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Адрес клиники</h4>
+                            <p>г. Екатеринбург, ул. Малышева, 28</p>
+                        </div>
+                    </div>
+                    <div class="contact-info__item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p><a href="tel:+73431234567">+7 (343) 123-45-67</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-info__item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Часы работы</h4>
+                            <p>Пн-Пт: 9:00-21:00<br>Сб-Вс: 10:00-18:00</p>
+                        </div>
+                    </div>
+                    <div class="contact-info__item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:info@whitedent.ru">info@whitedent.ru</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         КОНТАКТЫ + ФОРМА
+    ============================= -->
+    <section class="contacts" id="contacts">
+        <div class="container contacts__container">
+            <div class="contacts__info">
+                <span class="section__label">Контакты</span>
+                <h2 class="section__title">Запишитесь на <span class="accent">приём</span></h2>
+                <p class="contacts__text">Оставьте заявку — администратор перезвонит в течение 5 минут и подберёт удобное время</p>
+                
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Адрес клиники</h4>
+                        <p>г. Екатеринбург, ул. Малышева, 28</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Телефон</h4>
+                        <p><a href="tel:+73431234567">+7 (343) 123-45-67</a></p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Часы работы</h4>
+                        <p>Пн-Пт: 9:00 - 21:00<br>Сб-Вс: 10:00 - 18:00</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p><a href="mailto:info@whitedent.ru">info@whitedent.ru</a></p>
+                    </div>
+                </div>
+            </div>
+            
+            <form class="contacts__form">
+                <h3 class="form__title">Запись на консультацию</h3>
+                <p class="form__subtitle">Бесплатный осмотр и план лечения</p>
+                
+                <input type="text" placeholder="Ваше имя" class="form__input" required>
+                <input type="tel" placeholder="Телефон" class="form__input" required>
+                <select class="form__input" required>
+                    <option value="">Выберите услугу</option>
+                    <option>Терапия</option>
+                    <option>Гигиена</option>
+                    <option>Имплантация</option>
+                    <option>Протезирование</option>
+                    <option>Отбеливание</option>
+                    <option>Хирургия</option>
+                    <option>Ортодонтия</option>
+                    <option>Детская стоматология</option>
+                </select>
+                <input type="date" class="form__input" required>
+                
+                <button type="submit" class="btn btn--primary btn--full">Записаться на приём</button>
+                
+                <p class="form__note">
+                    <i class="fas fa-shield-alt"></i>
+                    Ваши данные защищены и не передаются третьим лицам
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- ============================
+         ФУТЕР
+    ============================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__col">
+                    <a href="#" class="logo">
+                        <span class="logo__icon">🦷</span>
+                        <span class="logo__text">White<span class="accent">Dent</span></span>
+                    </a>
+                    <p class="footer__about">Современная стоматологическая клиника премиум-класса в Екатеринбурге. Здоровая улыбка — наша работа.</p>
+                </div>
+                
+                <div class="footer__col">
+                    <h4 class="footer__title">Услуги</h4>
+                    <ul class="footer__links">
+                        <li><a href="#services">Терапия</a></li>
+                        <li><a href="#services">Имплантация</a></li>
+                        <li><a href="#services">Протезирование</a></li>
+                        <li><a href="#services">Отбеливание</a></li>
+                        <li><a href="#services">Детская стоматология</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__col">
+                    <h4 class="footer__title">Информация</h4>
+                    <ul class="footer__links">
+                        <li><a href="#doctors">Врачи</a></li>
+                        <li><a href="#promotions">Акции</a></li>
+                        <li><a href="#technology">Технологии</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                        <li><a href="#">Лицензии</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__col">
+                    <h4 class="footer__title">Соцсети</h4>
+                    <div class="footer__socials">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                    <div class="footer__licenses">
+                        <p>📋 Лицензия № ЛО-66-01-005829</p>
+                        <p>📋 Лицензия № ЛО-66-01-005830</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__text">© 2025 WhiteDent. Все права защищены.</p>
+                <p class="footer__dev">Сайт разработан <a href="#">Webly</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Кнопка наверх -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
